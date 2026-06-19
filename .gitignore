@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local env files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Service account keys and credential files
+*.json.key
+*-service-account*.json
+serviceAccountKey.json
+
+# Vercel build output
+.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

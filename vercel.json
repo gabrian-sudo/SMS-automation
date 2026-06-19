@@ -1,0 +1,12 @@
+{
+  "crons": [
+    { "path": "/api/cron/follow-ups",        "schedule": "0 14 * * *"  },
+    { "path": "/api/cron-review-followups",  "schedule": "0 10 * * *"  },
+    { "path": "/api/cron-weekly-report",     "schedule": "0 9 * * 1"   }
+  ],
+  "functions": {
+    "api/cron/follow-ups.js":       { "maxDuration": 60 },
+    "api/cron-review-followups.js": { "maxDuration": 60 },
+    "api/cron-weekly-report.js":    { "maxDuration": 60 }
+  }
+}
